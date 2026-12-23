@@ -6,7 +6,7 @@ The iPod classic 2.0.5 software is iPod classic firmware. vPod lets it run on yo
 
 - Small site: https://y1-community.github.io/ipod-classic-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/ipod-classic-vpod/releases/tag/2.0.5
-- SHA-256 of `rom_y2.zip`: `e9a841884d2a9934d2190b43d6aa1205a2767ae9bf29f43ea6d6cdd94cb059b1`
+- SHA-256 of `rom_y2.zip`: `243c5fb294dd1f07069aba97b49bc164afdc59334465df971e9e09d59758c0f5`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it: https://ryan-specter.github.io/y2linux-vpod/get/
 
