@@ -6,7 +6,7 @@ iPod classic 2.0.5 is Apple’s iPod classic firmware. vPod, the iPod Classic em
 
 - Small site: https://y1-community.github.io/ipod-classic-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/ipod-classic-vpod/releases/tag/2.0.5
-- SHA-256 of `rom_y2.zip`: `4b24924f313745d5d1fd5a7a6bf93d3fa3b2e7036aa8d344c82a5c0700612e0d`
+- SHA-256 of `rom_y2.zip`: `1155f7834fced2235df3e5772e0d34e8e628b6bee50afb013ab15918d8c39c65`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -29,6 +29,8 @@ iPod classic 2.0.5 is Apple’s iPod classic firmware. vPod, the iPod Classic em
 ## The Quick Menu on every firmware
 
 **Bluetooth, Wi-Fi and Audio Output settings are always close.** Hold **Menu/Back** and **Select/OK** together at any time, on any screen, on any firmware: iPod classic, RepriseOS, Rockbox, PodBox or RockPod. The Quick Menu opens over what you are doing. Turn the wheel to Bluetooth, Wi-Fi or Audio Output, press Select/OK to open it, then press Menu/Back to close the menu and go back. Your music keeps playing.
+
+**Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
 
 ## What is inside
 
