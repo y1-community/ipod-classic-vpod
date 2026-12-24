@@ -6,7 +6,7 @@ iPod classic 2.0.5 is Apple’s iPod classic firmware. vPod, the iPod Classic em
 
 - Small site: https://y1-community.github.io/ipod-classic-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/ipod-classic-vpod/releases/tag/2.0.5
-- SHA-256 of `rom_y2.zip`: `91a78bcca73db1d8d7e4d9877168cc793bd0e0aae1b66a2f2744f277075a5a53`
+- SHA-256 of `rom_y2.zip`: `4b24924f313745d5d1fd5a7a6bf93d3fa3b2e7036aa8d344c82a5c0700612e0d`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -68,7 +68,7 @@ The builder reads every firmware payload from the tree or the fetched inputs: th
 - Firmware-specific behaviour belongs in that firmware project, or in an ordinary extension/addon using the documented Linux bridge (`docs/IRIDIUM-REPRISE-BRIDGE.md` for RepriseOS, the Rockbox plugin API for Rockbox forks). The host does not patch a firmware's core.
 - Keep all bundled extensions and addons at the same latest revision in every flavour. A fix for one firmware must be checked against the others before release.
 - Official RepriseOS extensions come from the same catalog the RepriseOS Installer desktop app reads (`https://raw.githubusercontent.com/RepriseOS/extensions/catalog/catalog-v2.json`). Homebrew apps and games come from the same homebrew catalog the desktop app reads (`https://raw.githubusercontent.com/RepriseOS/homebrew/catalog/catalog-v1.json`). Our own extensions are packaged in `repriseOS-extensions/packages/` in this tree (primary) and the `y1-community/y2linux-vpod` mirror; they are not in either official catalog.
-- An extension release may carry a Linux payload (a rootfs tar.gz) for programs, scripts and dependencies. It self-stages with the extension, restores after a rootfs update and backs up replaced files. Rockbox add-ons are copied into every `.rockbox` and `.rockbox-*` profile on the card and internal disk copy, so any Rockbox fork receives them.
+- An extension release may carry a Linux payload (a rootfs tar.gz) for programs, scripts and dependencies. It self-stages with the extension, restores after a rootfs update and backs up replaced files. Rockbox add-ons are staged into each `.rockbox` profile that has a plugin loader (native plugins when the build's plugin ABI matches Rockbox 4.0, otherwise generated hypercall plugins). PodBox 26.12.19 has no plugin loader, so its host menu is reachable with Menu + Select only.
 - Get More > Update Extensions (RepriseOS), Iridium Get More and the Quick Menu update every installed extension, Linux payload and Rockbox add-on. The backend is `iridium-install --update-all` (bridge op 40 and runner op 40).
 - Click-wheel game zips download from `games/clickwheel-games` in [ryan-specter/y2linux-vpod](https://github.com/ryan-specter/y2linux-vpod), with [y1-community/y2linux-vpod](https://github.com/y1-community/y2linux-vpod) as the fallback.
 - Report issues and open pull requests in the main project; a flavour repo only carries its release asset, site and this README. Full extension, payload, Rockbox add-on and release docs are in `docs/EXTENSIONS.md`, `docs/EXPERIENCES.md` and `docs/PREVIEW.md` in the main tree, and on the [developer page](https://ryan-specter.github.io/y2linux-vpod/developers/).
