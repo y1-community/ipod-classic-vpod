@@ -2,11 +2,13 @@
 
 iPod classic 2.0.5 is Apple’s iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Innioasis Y2 on top of Iridium, the Linux distribution forked from Y2Linux.
 
-**Preview development build. Not a finished public release. This preview is on GitHub; RepriseOS and Rockbox preview releases are available for the Y2 in Innioasis Updater CE now, and more firmwares will land there later.**
+**Preview development build. Not a finished public release. This preview is on GitHub; RepriseOS and Rockbox preview releases are available for the Y2 in Innioasis Updater CE now, and more firmwares will land there later. You are testing a brand new emulator. Report an issue on [GitHub](https://github.com/ryan-specter/y2linux-vpod/issues/new), or join the [Discord](https://discord.gg/zHrT2zrcek).**
+
+**You are testing a brand new emulator.** vPod is a new iPod classic emulator, and Iridium is the Linux distribution that runs it on the Innioasis Y2. The software is still in development and can have bugs. Report an issue on [GitHub](https://github.com/ryan-specter/y2linux-vpod/issues/new), or join the [Discord](https://discord.gg/zHrT2zrcek) and send a message.
 
 - Small site: https://y1-community.github.io/ipod-classic-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/ipod-classic-vpod/releases/tag/2.0.5
-- SHA-256 of `rom_y2.zip`: `d338c14b48dbbd655f5eed1124f748c2c84adb102a0c1caf0e2ec108ee6b24bb`
+- SHA-256 of `rom_y2.zip`: `117a8c7c1946ff8596a0d371cd54018452c4105ba3e8d19fa881c6ba0e291a49`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -45,8 +47,8 @@ The zip is built from the main [vPod Linux tree](https://github.com/ryan-specter
 ```sh
 git clone https://github.com/ryan-specter/y2linux-vpod.git
 cd y2linux-vpod
-# Y2Linux 1.0 Beta 9.3.71, radio firmware, Rockbox/PodBox/RockPod and Classic inputs
-tools/fetch-first-install-inputs baseline-324
+# Y2Linux 1.0 Beta 9.3.73, radio firmware, Rockbox/PodBox/RockPod and Classic inputs
+tools/fetch-first-install-inputs baseline-326
 # ARM binaries, host tools, RVX extensions and Rockbox plugin builds (Linux with the cross compiler)
 CROSS=arm-linux-gnueabihf- tools/build-poc.sh
 tools/build-rvx --sdk firmware/.cache/rvx-sdk/repriseos-rvx-sdk-2.21.0 \
@@ -54,9 +56,9 @@ tools/build-rvx --sdk firmware/.cache/rvx-sdk/repriseos-rvx-sdk-2.21.0 \
 make -C firmware/rockbox-plugins rocks
 # Pack our own extensions, Linux payloads and Rockbox add-ons into repriseOS-extensions/packages/
 python3 tools/pack-own-extensions
-# Build this flavour (output: firmware/out/<Package>-1.0.0-beta.9.3.71-r1-first-flash.zip)
+# Build this flavour (output: firmware/out/<Package>-1.0.0-beta.9.3.73-r1-first-flash.zip)
 python3 firmware/make-flash-package.py --experience vpod-classic \
-  --release firmware/.cache/ci-inputs/y2linux/Y2Linux-1.0.0-beta.9.3.71-first-install \
+  --release firmware/.cache/ci-inputs/y2linux/Y2Linux-1.0.0-beta.9.3.73-first-install \
   --radio-firmware firmware/.cache/ci-inputs/radiofw \
   --classic-osos firmware/guest/classic-2.0.5/osos.bin \
   --no-owner-key --out firmware/out
